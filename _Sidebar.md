@@ -1,5 +1,5 @@
-## SMG
+## he4o
 
-* [Code](https://github.com/jiaxiaogang/SMG)
-* [Note](https://github.com/jiaxiaogang/SMG_NOTE)
-* [Book](https://github.com/jiaxiaogang/SMG_NOTE/blob/master/Book/SUMMARY.md#目录)
+* [源码](https://github.com/jiaxiaogang/he4o)
+* [螺旋论](https://github.com/jiaxiaogang/HELIX_THEORY)
+* [he4o主页](http://www.jiaxiaogang.top/)

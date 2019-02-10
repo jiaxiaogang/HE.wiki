@@ -1,1 +1,1 @@
-Welcome to the SMG wiki!
+Welcome to the he4o wiki!
